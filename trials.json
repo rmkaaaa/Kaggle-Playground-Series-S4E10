@@ -4,5 +4,6 @@
   "only_person_age": 0.527668755431483,
   "only_person_income": 0.7091582243068534,
   "only_person_home_ownership": 0.6784628587010869,
-  "only_person_emp_length": 0.5844583974446732
+  "only_person_emp_length": 0.5844583974446732,
+  "only_loan_intent": 0.5897014060844514
 }
