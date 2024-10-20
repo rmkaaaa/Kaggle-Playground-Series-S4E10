@@ -6,5 +6,6 @@
   "only_person_home_ownership": 0.6784628587010869,
   "only_person_emp_length": 0.5844583974446732,
   "only_loan_intent": 0.5897014060844514,
-  "only_loan_grade": 0.7629116766467066
+  "only_loan_grade": 0.7629116766467066,
+  "only_loan_amnt": 0.6215923489750121
 }
