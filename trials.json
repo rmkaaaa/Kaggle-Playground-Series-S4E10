@@ -9,5 +9,6 @@
   "only_loan_grade": 0.7629116766467066,
   "only_loan_amnt": 0.6215923489750121,
   "only_loan_int_rate": 0.767046765068273,
-  "only_loan_percent_income": 0.7401734800776182
+  "only_loan_percent_income": 0.7401734800776182,
+  "only_cb_person_default_on_file": 0.5969754080308568
 }
